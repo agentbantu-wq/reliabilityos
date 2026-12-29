@@ -186,3 +186,7 @@ a different RCA/remediation from different evidence.
   goal hidden_files/design-partner-pack-2026-12-26/. First outreach
   batch Mon Dec 28, channel permitting. Kill bar: 50 touches by
   Jan 25 → <3 conversations = pause selling, do not build more.
+- Dec 29: repo published public (github.com/agentbantu-wq/
+  reliabilityos) as the outreach link; 1 peer touch sent
+  (HyperProbe founders, published founders@); design-partner
+  touches still 0/50, LinkedIn-as-Shiva still the unlock.
